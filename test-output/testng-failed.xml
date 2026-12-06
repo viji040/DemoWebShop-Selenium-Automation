@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="classes" name="Failed suite [Suite]">
+  <test thread-count="3" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="TestNG.Book">
+        <methods>
+          <include name="aftermethod"/>
+          <include name="aftercls"/>
+          <include name="beforeclass"/>
+          <include name="healthBook"/>
+          <include name="beforeMethod"/>
+        </methods>
+      </class> <!-- TestNG.Book -->
+      <class name="TestNG.computer">
+        <methods>
+          <include name="aftermethod"/>
+          <include name="aftercls"/>
+          <include name="simcom"/>
+          <include name="beforeclass"/>
+          <include name="com2"/>
+          <include name="expcom"/>
+          <include name="beforeMethod"/>
+        </methods>
+      </class> <!-- TestNG.computer -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite thread-count="3" parallel="classes" name="Suite">
+	<test thread-count="4" parallel="classes" name="Test">
+		<classes>
+			<class name="TestNG.Book" />
+			<class name="TestNG.computer" />
+			<class name="TestNG.jewlrry" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
