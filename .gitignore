@@ -1,0 +1,15 @@
+
+# Maven
+target/
+
+# TestNG generated reports
+test-output/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Eclipse workspace metadata
+.metadata/
